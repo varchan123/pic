@@ -1,0 +1,7 @@
+{
+  "prompt": "A vast crowd of hundreds of small, anonymous human silhouettes filling the entire frame edge to edge, viewed from slightly above. Each figure is a solid color — a small cluster in one corner shades from deep cool blue to neutral grey, but the overwhelming majority of figures, roughly 80% of the frame, glow in intensifying shades of amber, orange, and deep ember red. The red figures are packed densely together, the heat colors bleeding into each other. No text, no labels, no axes, no charts, no graphs, no thermometers, no globes, no ice. Pure color and human form. Flat graphic style, high contrast, magazine editorial quality. 4:3 ratio, minimum detail per figure to maximize density.",
+  "model": "Imagen via Google Gemini",
+  "dataset_name": "GISS Surface Temperature Analysis (GISTEMP v4)",
+  "dataset_url": "https://data.giss.nasa.gov/gistemp/",
+  "insight": "Every year since 1977 has exceeded the 20th-century average global temperature — an unbroken 48-year streak of above-average warmth."
+}
